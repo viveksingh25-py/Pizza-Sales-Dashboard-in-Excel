@@ -32,6 +32,9 @@ An interactive Excel dashboard that analyzes pizza sales performance across reve
 | [Pizza Sales DashBoard.xlsx](./Pizza%20Sales%20DashBoard.xlsx) | Interactive Excel dashboard and pivot analysis |
 | [pizza_sales.csv](./pizza_sales.csv) | Raw pizza sales transaction data |
 | [Snapshot of the Dashboard.png](./Snapshot%20of%20the%20Dashboard.png) | Dashboard preview image |
+| [SQLQuery1_Pizza_sales.sql](./SQLQuery1_Pizza_sales.sql) | SQL Server / T-SQL analysis queries |
+| [pizza_sales.sql](./pizza_sales.sql) | MySQL analysis queries |
+| [PIZZA SALES SQL QUERIES.docx](./PIZZA%20SALES%20SQL%20QUERIES.docx) | SQL query reference document |
 | [Pizza Background.jpg](./Pizza%20Background.jpg) | Dashboard background image |
 | [Pizza Background.pptx](./Pizza%20Background.pptx) | Editable source for the dashboard background |
 
@@ -51,6 +54,34 @@ The CSV dataset contains the following fields:
 - `pizza_category`
 - `pizza_ingredients`
 - `pizza_name`
+
+## SQL Analysis
+
+The SQL files include queries for:
+
+1. Total revenue
+2. Average order value
+3. Total pizzas sold
+4. Total distinct orders
+5. Average pizzas per order
+6. Daily and hourly order trends
+7. Sales percentage by category and size
+8. Pizzas sold by category
+9. Best-selling and lowest-selling pizzas
+
+Choose the SQL file that matches your database:
+
+- **SQL Server:** `SQLQuery1_Pizza_sales.sql`
+- **MySQL:** `pizza_sales.sql`
+
+Before running MySQL queries, create and select the database:
+
+```sql
+CREATE DATABASE pizza_db;
+USE pizza_db;
+```
+
+Import `pizza_sales.csv` into a table named `pizza_sales`, then execute the queries.
 
 ## How to Use
 
